@@ -1,0 +1,18 @@
+==========================================
+Student 1
+Name :Neel
+
+Roll No :36
+Marks :34
+==========================================
+Student 2
+Name :Priyanshu
+
+Roll No :25
+Marks :56
+==========================================
+Student 3
+Name :ohit
+
+Roll No :0
+Marks :565
